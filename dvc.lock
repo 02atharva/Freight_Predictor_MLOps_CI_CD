@@ -5,22 +5,22 @@ stages:
     deps:
     - path: data/freight.csv
       hash: md5
-      md5: 714c07af504b1f401da7491cfd9ed5f0
-      size: 4539
+      md5: 960ee2e880827eb450c0dc51192b2c7f
+      size: 22453
     - path: train.py
       hash: md5
       md5: 489189fa176883019240828007a50a37
       size: 1562
     params:
       params.yaml:
-        model: linear
-        version: 1
+        model: forest
+        version: 2
     outs:
     - path: metrics.json
       hash: md5
-      md5: dcc015a3d190eb04d63c2879df5480b1
+      md5: d9b57ae6926557b8d11fee72900c9731
       size: 14
     - path: model.pkl
       hash: md5
-      md5: f572e14b295a383f4fa7fc27ddb509db
-      size: 516
+      md5: f633ec14e8cd185873a77327f45d82bb
+      size: 1612380
