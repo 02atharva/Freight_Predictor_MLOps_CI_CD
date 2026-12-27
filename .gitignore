@@ -9,3 +9,4 @@ publish/
 Freight.cmd
 mlflow.db
 mlruns/
+/model.pkl
